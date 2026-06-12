@@ -1,6 +1,6 @@
 export const contact = {
-  email: "replace-with-your-email@example.com",
-  telegram: "@replace_me",
+  email: "grishasidorin@gmail.com",
+  telegram: "@og_grusha",
   github: "https://github.com/oggrusha",
 };
 

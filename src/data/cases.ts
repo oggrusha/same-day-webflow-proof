@@ -14,6 +14,13 @@ export type ProofCase = {
     title: string;
     items: string[];
   };
+  visual: {
+    image: string;
+    scene: string;
+    previewTitle: string;
+    previewSubtitle: string;
+    chips: string[];
+  };
 };
 
 export const cases: ProofCase[] = [
@@ -60,6 +67,13 @@ export const cases: ProofCase[] = [
       title: "Auto-body form fields",
       items: ["Name", "Phone", "Zip", "Damage description"],
     },
+    visual: {
+      image: "/assets/auto-body-hero.png",
+      scene: "Auto Body",
+      previewTitle: "Auto Body Repair in Los Angeles",
+      previewSubtitle: "/auto-body-repair-in-pacoima-ca",
+      chips: ["Demo proof - not a client result", "Lead form", "LocalBusiness", "CallRail DNI"],
+    },
   },
   {
     slug: "local-service",
@@ -102,6 +116,13 @@ export const cases: ProofCase[] = [
       title: "Local SEO checklist",
       items: ["Service + city title", "NAP placeholder", "FAQ content", "Schema notes"],
     },
+    visual: {
+      image: "/assets/local-service.png",
+      scene: "Local Service",
+      previewTitle: "Emergency service page",
+      previewSubtitle: "Mobile CTA / booking form / service area",
+      chips: ["Demo proof - not a client result", "Emergency CTA", "Short form", "FAQ strip"],
+    },
   },
   {
     slug: "b2b-health",
@@ -143,6 +164,13 @@ export const cases: ProofCase[] = [
     spotlight: {
       title: "Five-page map",
       items: ["Home", "Solutions", "Resources", "About", "Contact"],
+    },
+    visual: {
+      image: "/assets/b2b-health.png",
+      scene: "B2B Health",
+      previewTitle: "B2B health science Webflow structure",
+      previewSubtitle: "Category clarity / resources CMS / contact CTA",
+      chips: ["Demo proof - not a client result", "Compliance-safe", "CMS resources", "No medical claims"],
     },
   },
   {
@@ -187,6 +215,13 @@ export const cases: ProofCase[] = [
       title: "Rescue focus",
       items: ["Mobile hierarchy", "Variant clarity", "Sticky CTA", "Theme-safe rollback"],
     },
+    visual: {
+      image: "/assets/shopify-rescue.png",
+      scene: "Shopify",
+      previewTitle: "Product page rescue",
+      previewSubtitle: "Duplicate theme first / scoped CSS / rollback notes",
+      chips: ["Demo proof - not a client result", "Sticky CTA", "Scoped CSS", "Duplicate theme"],
+    },
   },
   {
     slug: "agency-overflow",
@@ -228,6 +263,13 @@ export const cases: ProofCase[] = [
     spotlight: {
       title: "Small task menu",
       items: ["Webflow section", "Framer cleanup", "Shopify CSS", "Mobile QA"],
+    },
+    visual: {
+      image: "/assets/agency-overflow.png",
+      scene: "Agency",
+      previewTitle: "Agency overflow task board",
+      previewSubtitle: "Tickets / QA / Loom placeholder / handoff",
+      chips: ["Demo proof - not a client result", "White-label", "QA checklist", "Change list"],
     },
   },
 ];
