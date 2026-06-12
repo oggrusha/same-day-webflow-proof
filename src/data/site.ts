@@ -16,22 +16,22 @@ export const pricing = [
   {
     name: "Quick Fix",
     price: "$75",
-    detail: "One clear issue, fast diagnosis, direct handoff note.",
+    detail: "One clear issue, a short fix note, and no open-ended rebuild.",
   },
   {
     name: "Rescue Pack",
     price: "$150",
-    detail: "2-3 fixes, mobile QA, link/form pass, clean handoff.",
+    detail: "2-3 fixes, mobile QA, link/form pass, and a handoff note.",
   },
   {
     name: "Same-Day Build",
     price: "$250+",
-    detail: "Build from prepared guide, copy, assets, or page structure.",
+    detail: "A page built from your prepared guide, copy, assets, or Figma.",
   },
   {
     name: "CRO/Local SEO Build",
     price: "Custom fixed scope",
-    detail: "Landing structure, local intent, lead forms, and tracking placeholders.",
+    detail: "Landing structure, local intent, lead forms, and analytics placeholders.",
   },
 ];
 
@@ -72,6 +72,6 @@ export const faqs = [
   {
     question: "Do you use AI?",
     answer:
-      "I may use AI for speed, but the work is reviewed by hand for structure, copy clarity, responsiveness, and implementation quality.",
+      "Yes, for speed on drafts and checks. I still review the structure, copy, responsive layout, and handoff notes myself.",
   },
 ];

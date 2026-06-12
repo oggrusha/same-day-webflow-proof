@@ -29,8 +29,9 @@ export default function Home() {
         <div className="grid gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:items-center">
           <div>
             <p className="eyebrow">Same-Day Site Rescue</p>
-            <h1 className="mt-5 max-w-5xl text-5xl font-black leading-[0.98] text-[#f5f0e8] sm:text-6xl md:text-7xl">
-              I build and fix Webflow, landing and Shopify pages that need to convert fast.
+            <h1 className="hero-title mt-5 text-5xl font-black leading-[0.94] text-[#f5f0e8] sm:text-6xl md:text-8xl">
+              I build and fix <em>Webflow</em>, landing and Shopify pages that need to convert
+              fast.
             </h1>
             <p className="mt-6 max-w-3xl text-xl leading-9 text-[#c9c1b4]">
               Same-day rescue for broken pages, urgent landing builds, mobile issues, lead
@@ -45,7 +46,7 @@ export default function Home() {
               </a>
             </div>
           </div>
-          <div className="soft-card rounded-lg p-4 md:p-5">
+          <div className="soft-card rounded-lg p-4 md:p-5 lg:-rotate-1">
             <div className="rounded-md border border-white/10 bg-[#0c0f13] p-4">
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <span className="text-sm font-black text-[#f5f0e8]">Scope board</span>
@@ -69,6 +70,20 @@ export default function Home() {
                   </div>
                 ))}
               </div>
+              <div className="mt-4 grid grid-cols-3 gap-3 border-t border-white/10 pt-4">
+                {[
+                  ["05", "proof routes"],
+                  ["00", "fake claims"],
+                  ["01", "handoff note"],
+                ].map(([value, label]) => (
+                  <div key={label}>
+                    <p className="font-editorial text-3xl font-semibold text-[#f5f0e8]">
+                      {value}
+                    </p>
+                    <p className="metric-label mt-1">{label}</p>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
@@ -88,12 +103,12 @@ export default function Home() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Services"
-            title="Small scopes built like serious work."
-            text="The offer is deliberately narrow: practical page builds, fixes, and conversion passes that can be reviewed quickly."
+            title="Small scopes I can actually finish."
+            text="The offer stays narrow on purpose: page builds, fixes, and conversion passes with enough QA to hand over without a long call."
           />
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-5">
             {services.map((service) => (
-              <div className="soft-card rounded-lg p-5" key={service}>
+              <div className="proof-tile soft-card rounded-lg p-5" key={service}>
                 <div className="mb-5 h-1.5 w-12 rounded-full bg-[#d2a84f]" />
                 <h3 className="text-lg font-black leading-7 text-[#f5f0e8]">{service}</h3>
               </div>
@@ -107,13 +122,15 @@ export default function Home() {
           <SectionHeader
             eyebrow="Fixed scope pricing"
             title="Simple entry points for urgent work."
-            text="These are starting scopes for application conversations. Larger work gets split before build time."
+            text="These are starting scopes for application conversations. If the job is bigger, I split the first useful pass from the later rebuild."
           />
           <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
             {pricing.map((card) => (
-              <article className="soft-card rounded-lg p-6" key={card.name}>
+              <article className="proof-tile soft-card rounded-lg p-6" key={card.name}>
                 <h3 className="text-xl font-black text-[#f5f0e8]">{card.name}</h3>
-                <p className="mt-4 text-3xl font-black text-[#d2a84f]">{card.price}</p>
+                <p className="font-editorial mt-4 text-3xl font-semibold text-[#d2a84f]">
+                  {card.price}
+                </p>
                 <p className="mt-4 text-sm leading-6 text-[#b7b0a4]">{card.detail}</p>
               </article>
             ))}
@@ -126,7 +143,7 @@ export default function Home() {
           <SectionHeader
             eyebrow="Process"
             title="A short loop with a visible finish line."
-            text="The work starts only after the inputs and scope are clear enough to avoid open-ended rebuilding."
+            text="I need the link, assets, and target outcome first. Then I keep the fix small enough to review."
           />
           <ol className="grid gap-4 md:grid-cols-5">
             {processSteps.map((step, index) => (
@@ -143,13 +160,13 @@ export default function Home() {
         <div className="container-x">
           <SectionHeader
             eyebrow="Proof cases"
-            title="Demo structures for the work I apply to."
-            text="These are not client claims. They show page structure, conversion logic, and implementation judgment for common freelance requests."
+            title="Proof pages for the jobs I send proposals to."
+            text="These are not client wins. They show how I would structure the page, what I would track, and where I would keep scope tight."
           />
           <div className="grid gap-5 md:grid-cols-2">
             {cases.map((proofCase) => (
               <Link
-                className="soft-card focus-ring group rounded-lg p-6 transition duration-200 hover:-translate-y-1 hover:border-[#d2a84f]/50"
+                className="proof-tile soft-card focus-ring group rounded-lg p-6 transition duration-200 hover:-translate-y-1 hover:border-[#d2a84f]/50"
                 href={`/cases/${proofCase.slug}`}
                 key={proofCase.slug}
               >
@@ -217,7 +234,7 @@ export default function Home() {
           <SectionHeader
             eyebrow="FAQ"
             title="Straight answers before access changes hands."
-            text="The point is a clean first pass, not a vague rebuild."
+            text="A small fix needs boring clarity: what is broken, what changes, and what gets checked before handoff."
           />
           <div className="grid gap-4 md:grid-cols-2">
             {faqs.map((faq) => (

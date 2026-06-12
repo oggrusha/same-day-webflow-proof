@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { Archivo, IBM_Plex_Serif } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
 
 const siteTitle = "Same-Day Site Rescue";
 const siteDescription =
-  "Same-day Webflow, landing page, Shopify and local-service lead-gen proof builds.";
+  "Proof pages for same-day Webflow, landing page, Shopify and local-service lead-gen work.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://same-day-webflow-proof.vercel.app"),
@@ -26,9 +27,22 @@ export const metadata: Metadata = {
   },
 };
 
+const archivo = Archivo({
+  subsets: ["latin"],
+  variable: "--font-archivo",
+  display: "swap",
+});
+
+const plexSerif = IBM_Plex_Serif({
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  variable: "--font-serif",
+  display: "swap",
+});
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${archivo.variable} ${plexSerif.variable}`}>
       <body>
         <div className="grain" aria-hidden="true" />
         <a

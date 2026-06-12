@@ -56,7 +56,7 @@ export default async function CasePage({ params }: PageProps) {
   }
 
   return (
-    <>
+    <div className="case-page-shell">
       <section className="container-x py-14 md:py-20">
         <Link className="focus-ring text-sm font-black text-[#d2a84f]" href="/#proof">
           Back to proof cases
@@ -64,7 +64,7 @@ export default async function CasePage({ params }: PageProps) {
         <div className="mt-8 grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-end">
           <div>
             <p className="eyebrow">{proofCase.kicker}</p>
-            <h1 className="mt-4 text-4xl font-black leading-tight text-[#f5f0e8] md:text-6xl">
+            <h1 className="mt-4 max-w-4xl text-4xl font-black leading-tight text-[#f5f0e8] md:text-7xl">
               {proofCase.title}
             </h1>
             <p className="mt-5 max-w-3xl text-lg leading-8 text-[#c9c1b4]">{proofCase.goal}</p>
@@ -79,7 +79,7 @@ export default async function CasePage({ params }: PageProps) {
               ))}
             </div>
           </div>
-          <aside className="soft-card rounded-lg p-6">
+          <aside className="proof-tile soft-card rounded-lg p-6 lg:translate-y-6">
             <h2 className="text-xl font-black text-[#f5f0e8]">{proofCase.spotlight.title}</h2>
             <div className="mt-5 grid gap-3 sm:grid-cols-2">
               {proofCase.spotlight.items.map((item) => (
@@ -114,6 +114,18 @@ export default async function CasePage({ params }: PageProps) {
         </div>
       </section>
 
+      <div className="mobile-case-bar sm:hidden">
+        <a className="button-secondary focus-ring px-3 text-sm" href="tel:+10000000000">
+          Call placeholder
+        </a>
+        <a
+          className="button-primary focus-ring px-3 text-sm"
+          href={`mailto:${contact.email}?subject=${encodeURIComponent(proofCase.title)}`}
+        >
+          Send brief
+        </a>
+      </div>
+
       <section className="border-t border-white/10 py-14">
         <div className="container-x soft-card rounded-lg p-7 md:p-10">
           <div className="grid gap-6 md:grid-cols-[1fr_auto] md:items-center">
@@ -136,6 +148,6 @@ export default async function CasePage({ params }: PageProps) {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }

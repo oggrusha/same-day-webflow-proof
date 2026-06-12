@@ -21,12 +21,12 @@ export const cases: ProofCase[] = [
     slug: "auto-body",
     title: "Auto Body Lead Gen Landing — CRO + Local SEO Demo",
     kicker: "Emergency intent / local service / tracking placeholders",
-    goal: "This page is for applying to auto-body and local-service CRO jobs.",
+    goal: "Use this link when a job asks for auto-body, repair-shop, or local-service CRO work.",
     labels: ["Demo build", "Proof concept", "No client data"],
     problem:
-      "Many repair pages bury the emergency action behind slow galleries, thin trust copy, and desktop-first forms. A same-day rescue needs to make the phone call, quote request, and service area obvious immediately.",
+      "A repair-shop page often hides the call button under galleries, review widgets, and desktop-only spacing. The first pass needs the phone number, quote form, and service area in front of the visitor.",
     buildGoal:
-      "Create a fast mobile-first lead page with emergency intent above the fold, a visible form, service cards, trust signals, and a repeatable neighborhood page structure.",
+      "Build the mobile lead path first: emergency headline, call CTA, quote form, trust row, service cards, and a neighborhood-page pattern.",
     pageSections: [
       "Above-the-fold emergency intent with phone CTA and quote CTA",
       "Sticky mobile click-to-call bar",
@@ -65,12 +65,12 @@ export const cases: ProofCase[] = [
     slug: "local-service",
     title: "Local Service Rescue Page — Calls, Forms, Mobile",
     kicker: "Emergency plumbing demo / service calls / mobile QA",
-    goal: "This proof shows a practical rescue structure for urgent local-service pages.",
+    goal: "Use this link for emergency plumbing, dental repair, HVAC, locksmith, and similar call-first jobs.",
     labels: ["Demo build", "Example structure", "No client data"],
     problem:
-      "Local-service visitors often arrive from mobile search with an immediate problem. If the call button, service area, form, and trust cues are hard to find, the page loses the lead.",
+      "Local-service visitors usually land from mobile search while they are trying to solve one problem. If the call button, service area, or form is buried, they leave.",
     buildGoal:
-      "Build a compact emergency plumbing-style page that prioritizes click-to-call, a short form, map/trust placeholders, FAQ, and local SEO basics.",
+      "Build a compact emergency-service page with click-to-call, a short form, map/trust placeholders, FAQ, and local SEO basics.",
     pageSections: [
       "Mobile CTA bar",
       "Short emergency service form",
@@ -107,12 +107,12 @@ export const cases: ProofCase[] = [
     slug: "b2b-health",
     title: "B2B Health Science Webflow Site — 5-Page Structure",
     kicker: "Webflow-ready / compliance-safe / CMS resources",
-    goal: "This proof shows the information architecture for a small B2B health-science Webflow build.",
+    goal: "Use this link for small B2B health-science Webflow jobs that need structure before polish.",
     labels: ["Proof concept", "Example structure", "No client data"],
     problem:
-      "Technical health-science companies need credibility and clarity, but the copy must avoid unsupported medical claims. The site structure has to guide buyers without overpromising.",
+      "Health-science pages need credibility without loose medical claims. Buyers still need a clear path through the product, proof placeholders, resources, and contact flow.",
     buildGoal:
-      "Map a five-page Webflow-style site with a clear homepage, service/product pages, credibility blocks, compliance-safe placeholders, CMS-ready resources, and a simple CTA flow.",
+      "Map a five-page Webflow-style site: homepage, service/product sections, credibility blocks, compliance-safe placeholders, CMS-ready resources, and contact CTA.",
     pageSections: [
       "Homepage: category, problem, product/service overview, credibility, CTA",
       "Product or service detail sections",
@@ -149,12 +149,12 @@ export const cases: ProofCase[] = [
     slug: "shopify-rescue",
     title: "Shopify Product Page Rescue — Theme/CSS/Liquid Fix Demo",
     kicker: "Theme-safe / product CTA / CSS and Liquid notes",
-    goal: "This proof is for Shopify theme, CSS, Liquid, and conversion rescue tasks.",
+    goal: "Use this link for Shopify theme cleanup, CSS fixes, Liquid edits, and product-page rescue jobs.",
     labels: ["Demo build", "Proof concept", "No client data"],
     problem:
       "A product page can look broken after theme edits: cramped mobile layout, weak buy box hierarchy, hidden delivery details, and fragile custom CSS applied directly to the live theme.",
     buildGoal:
-      "Show a theme-safe rescue structure with before/after cards, a sticky product CTA, trust/FAQ areas, and notes for staging before live theme changes.",
+      "Show a theme-safe fix path with before/after cards, sticky product CTA, trust/FAQ areas, and staging notes before live theme changes.",
     pageSections: [
       "Broken product page problem framing",
       "Before/after style cards",
@@ -192,10 +192,10 @@ export const cases: ProofCase[] = [
     slug: "agency-overflow",
     title: "Agency Overflow Support — Webflow/Framer/Shopify",
     kicker: "White-label / small tasks / clean handoff",
-    goal: "This proof is for agencies that need fast implementation support without adding client-management load.",
+    goal: "Use this link when an agency needs a builder for scoped Webflow, Framer, or Shopify tasks.",
     labels: ["Example structure", "Proof concept", "No client data"],
     problem:
-      "Agencies often need a reliable builder for small scoped tasks: Webflow sections, responsive fixes, Shopify CSS, Framer cleanup, QA passes, and handoff documentation.",
+      "Agencies often need help with the small tickets that block delivery: Webflow sections, responsive fixes, Shopify CSS, Framer cleanup, QA passes, and handoff notes.",
     buildGoal:
       "Present a white-label support structure with task types, a QA checklist, Loom/change-list placeholders, and clear boundaries around client communication.",
     pageSections: [
